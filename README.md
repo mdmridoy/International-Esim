@@ -1,2 +1,0 @@
-# International-Esim
-upload apk
